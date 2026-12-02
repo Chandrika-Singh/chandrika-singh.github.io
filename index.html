@@ -223,6 +223,20 @@
      "position": 4,
      "item": {
       "@type": "CreativeWork",
+      "name": "Ensure: making it an everyday habit",
+      "description": "Team marketing research project at Nanyang Business School: interviews and a simulated survey on why Indonesian working parents don't drink Abbott's Ensure regularly, with a campaign, 4Ps plan and a 3-month Jakarta pilot.",
+      "creator": {
+       "@id": "https://chandrika-singh.github.io/#chandrika"
+      },
+      "url": "https://chandrika-singh.github.io/#ensure",
+      "image": "https://chandrika-singh.github.io/img/ensure.jpg"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "CreativeWork",
       "name": "Euthymol: the last detail",
       "description": "Digital marketing group project: repositioning a heritage pink toothpaste in Singapore with #TheLastDetail, an owned website and CRM club, and a S$138K plan that pays back by month 18.",
       "creator": {
@@ -234,7 +248,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "CreativeWork",
       "name": "The Riverhouse: a secret worth finding",
@@ -248,7 +262,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 6,
+     "position": 7,
      "item": {
       "@type": "CreativeWork",
       "name": "Hey! Chips: veggies that fit your day",
@@ -318,7 +332,7 @@
      "name": "Which industries has Chandrika worked on?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Luxury retail (Grand Seiko), FMCG snacks (Hey! Chips), premium oral care (Euthymol), hospitality (The Riverhouse, Clarke Quay), telecom and healthcare."
+      "text": "Luxury retail (Grand Seiko), FMCG snacks (Hey! Chips), premium oral care (Euthymol), adult nutrition (Abbott's Ensure, Indonesia), hospitality (The Riverhouse, Clarke Quay), telecom and healthcare."
      }
     },
     {
@@ -477,6 +491,7 @@ section,article{scroll-margin-top:68px}
 .work{padding-block:clamp(56px,8vw,104px);border-top:1px solid var(--line)}
 .bento{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,22px)}
 @media (max-width:760px){.bento{grid-template-columns:1fr}}
+@media (min-width:761px){.bento>.card:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto}.bento>.card:last-child:nth-child(odd) img{border-bottom:0;border-right:1px solid var(--line)}.bento>.card:last-child:nth-child(odd) .meta{justify-content:center;padding:28px}}
 .card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;min-width:0;border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(16,24,40,.10);border-color:var(--cobalt)}
 .card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--paper);border-bottom:1px solid var(--line)}
@@ -796,6 +811,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="bento">
         <a class="card" href="#megacorp"><img width="1200" height="675" src="img/mega.jpg" alt="MegaCorp strategy simulation deck cover with the five-person team" loading="lazy"><span class="arrow"><svg width="18" height="18"><use href="#i-arrow"/></svg></span><div class="meta"><span class="pill">Strategy simulation</span><h3>MegaCorp: eight periods at the top</h3><span class="out">#1 in revenue, profit and share price of six firms</span></div></a>
         <a class="card" href="#grandseiko"><img width="1200" height="675" src="img/gs.jpg" alt="Grand Seiko in Singapore marketing strategy deck cover" loading="lazy"><span class="arrow"><svg width="18" height="18"><use href="#i-arrow"/></svg></span><div class="meta"><span class="pill">Luxury retail</span><h3>Grand Seiko in Singapore</h3><span class="out">Turning boutique visits into local sales</span></div></a>
+        <a class="card" href="#ensure"><img width="1400" height="788" src="img/ensure.jpg" alt="Making Ensure an everyday habit: research deck cover with an Ensure tin and a glass of milk" loading="lazy"><span class="arrow"><svg width="18" height="18"><use href="#i-arrow"/></svg></span><div class="meta"><span class="pill">Consumer research</span><h3>Ensure: making it an everyday habit</h3><span class="out">Why trusted nutrition isn't a daily drink, and how to fix it</span></div></a>
         <a class="card" href="#euthymol"><img width="1400" height="788" src="img/eu-1.jpg" alt="Euthymol digital marketing deck cover with the pink toothpaste tube" loading="lazy"><span class="arrow"><svg width="18" height="18"><use href="#i-arrow"/></svg></span><div class="meta"><span class="pill">Digital marketing</span><h3>Euthymol: the last detail</h3><span class="out">Making a heritage toothpaste a style choice in Singapore</span></div></a>
         <a class="card ai" href="#ai">
           <div class="chatviz" aria-hidden="true"><div class="q">Best mobile plan for students?</div><div class="a"><span><i style="width:60%"></i></span><span><i style="width:44%"></i></span><span><i style="width:52%"></i></span><span class="you">Your brand: not mentioned</span></div><div class="q">Best hospital for neuro-rehab?</div><div class="a"><span><i style="width:56%"></i></span><span><i style="width:48%"></i></span><span class="you">Your brand: not in the top 10</span></div></div>
@@ -977,6 +993,59 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div class="move"><h4>Make it easy to discover</h4><p>Short videos of the craft, content for milestone moments, and correct boutique facts in search and AI.</p><span class="ev">6 of 20 bought for a milestone</span></div>
         <div class="move"><h4>A Closer Look sessions</h4><p>Bookable hands-on sessions with newcomer and collector tracks, and an advisor who follows up for 90 days.</p><span class="ev">"As long as I am not ignored"</span></div>
         <div class="move"><h4>A capped learning pilot</h4><p>Six sessions, 48 seats, measured on boutique records. Scale only if it passes the gates.</p><span class="ev">Break-even: 6 sales at S$2K contribution</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ============ ENSURE ============ -->
+  <article class="case" id="ensure">
+    <div class="wrap">
+      <div class="case-top">
+        <div>
+          <div class="kick"><span class="pill">Consumer research · healthcare</span><span class="pill gold">Team project · NBS</span></div>
+          <h2>Ensure: making it an everyday habit</h2>
+          <p class="lede">Abbott's Ensure is the best-known adult nutrition brand in Indonesia, yet almost nobody drinks it regularly. We asked why working parents in their 40s and 50s don't, tested five hypotheses, and turned the answers into a campaign and a 3-month pilot.</p>
+        </div>
+        <dl class="meta-list">
+          <div><dt>My role</dt><dd>Research design, interview analysis and the campaign and go-to-market plan</dd></div>
+          <div><dt>Context</dt><dd>Marketing Research, MSc Marketing Science, Team 10</dd></div>
+          <div><dt>Methods</dt><dd>10 in-depth interviews, a 6,000-respondent simulated survey, hypothesis testing</dd></div>
+        </dl>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>84%</b><span>know Ensure, more than any rival brand (survey)</span></div>
+        <div class="stat"><b>16%</b><span>of those who know it drink it weekly or more; none daily</span></div>
+        <div class="stat"><b>6 of 10</b><span>interviewees rely mainly on supplements, and none on milk</span></div>
+        <div class="stat"><b>4×</b><span>as many would drink it on a busy workday as when recovering from illness</span></div>
+      </div>
+      <div class="gallery-label"><span class="eyebrow">From our final deck · campaign images made with generative AI</span><span class="eyebrow">Tap to enlarge</span></div>
+      <div class="gallery" data-gallery>
+        <button type="button" data-src="img/ensure-16.jpg" data-cap="The big idea: A better start to a busy day, with what we want people to think, feel and do (AI-generated concept ad)"><img width="1400" height="788" src="img/ensure-16.jpg" alt="Slide: the big idea, a better start to a busy day" loading="lazy"><span>The big idea</span></button>
+        <button type="button" data-src="img/ensure-17.jpg" data-cap="Four campaign ideas: a hero film series, #EnsureCaraku recipes, commute placements and wellness runs (AI-generated mock-ups)"><img width="1400" height="788" src="img/ensure-17.jpg" alt="Slide: four campaign ideas" loading="lazy"><span>Four campaign ideas</span></button>
+        <button type="button" data-src="img/ensure-12.jpg" data-cap="Hypothesis scorecard: two held, two held in part, one did not"><img width="1400" height="788" src="img/ensure-12.jpg" alt="Slide: hypothesis scorecard" loading="lazy"><span>Hypothesis scorecard</span></button>
+        <button type="button" data-src="img/ensure-15.jpg" data-cap="Tone of voice: from clinical to everyday strength"><img width="1400" height="788" src="img/ensure-15.jpg" alt="Slide: tone of voice shift" loading="lazy"><span>Tone of voice</span></button>
+        <button type="button" data-src="img/ensure-21.jpg" data-cap="Three phases over 12 months, each with one number to move"><img width="1400" height="788" src="img/ensure-21.jpg" alt="Slide: phasing and KPIs" loading="lazy"><span>Phasing and KPIs</span></button>
+      </div>
+      <div class="finding">
+        <div class="copy">
+          <span class="eyebrow">The insight</span>
+          <h3>Awareness is solved; the habit is the problem</h3>
+          <ul>
+            <li><strong>People already trust it.</strong> All 10 interviewees gave nutrition the top score, and 7 of 10 described Ensure by what's inside.</li>
+            <li><strong>But it looks like a product for the sick.</strong> 6 of 10 called it a drink for older or ill people: "If we are already healthy and fit, then why buy?"</li>
+            <li><strong>Doctors reassure, they don't sell.</strong> Doctors were the most trusted source (4.6 of 5), yet 7 of 10 ranked a doctor's advice last as a reason to buy, so our endorsement hypothesis failed.</li>
+          </ul>
+        </div>
+        <figure class="chart">
+          <div class="ch-title"><b>How often people who know Ensure drink it</b><span class="eyebrow" style="font-size:.6875rem">simulated survey, n = 6,000</span></div>
+          <svg id="ensureBars" viewBox="0 0 560 230" role="img" aria-label="Bar chart: 52% tried Ensure and stopped, 32% drink it less than weekly, 12% weekly, 4% several times a week, 0% daily"></svg>
+        </figure>
+      </div>
+      <div class="moves">
+        <div class="moves-head"><span class="eyebrow">What we recommended</span><h3>From "fixes you" to "keeps you going"</h3></div>
+        <div class="move"><h4>Own the busy morning</h4><p>"A better start to a busy day": one glass at breakfast instead of a skipped meal or a shelf of supplements, never the words sick, elderly or recovery.</p><span class="ev">Over 1 in 3 would drink it instead of a skipped meal</span></div>
+        <div class="move"><h4>Hold the premium</h4><p>No price cuts and no pack changes. Value-adds such as shakers and samples instead of discounts, with Ensure placed where the day happens: commute, office, Shopee, minimarket.</p><span class="ev">~3 in 4 say premium nutrition is worth its price</span></div>
+        <div class="move"><h4>Pilot before scaling</h4><p>A 3-month Greater Jakarta pilot, judged on trial and repeat purchase, with one number to move in each phase.</p><span class="ev">Year-1 goal: weekly drinkers from 16% to 25%</span></div>
       </div>
     </div>
   </article>
@@ -1235,7 +1304,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div><dt>What makes Chandrika different from other marketers?</dt><dd>A behavioural background. Chandrika studied economics, psychology and sociology (BA, Sophia College, University of Mumbai) and public policy (MA, O.P. Jindal Global University) before marketing, so the work focuses on how customers actually decide, which nudges change behaviour, and what the evidence can and cannot prove.</dd></div>
         <div><dt>What results has Chandrika delivered?</dt><dd>As Chief Marketing Strategy Officer of MegaCorp in a Markstrat simulation, Chandrika's team finished first of six firms with $346M revenue and $191M profit before tax. Chandrika has also audited how AI assistants recommend brands across 32 buyer questions in three languages.</dd></div>
         <div><dt>What is AEO and GEO?</dt><dd>Answer engine optimisation and generative engine optimisation: making sure AI assistants such as ChatGPT, Gemini and Perplexity describe a brand accurately and recommend it when customers ask.</dd></div>
-        <div><dt>Which industries has Chandrika worked on?</dt><dd>Luxury retail (Grand Seiko), FMCG snacks (Hey! Chips), premium oral care (Euthymol), hospitality (The Riverhouse, Clarke Quay), telecom and healthcare.</dd></div>
+        <div><dt>Which industries has Chandrika worked on?</dt><dd>Luxury retail (Grand Seiko), FMCG snacks (Hey! Chips), premium oral care (Euthymol), adult nutrition (Abbott's Ensure, Indonesia), hospitality (The Riverhouse, Clarke Quay), telecom and healthcare.</dd></div>
         <div><dt>How can I contact Chandrika?</dt><dd>Email chandrikasingh4395@gmail.com or connect on LinkedIn at linkedin.com/in/chandrikasingh4395.</dd></div>
       </dl>
     </div>
@@ -1316,6 +1385,7 @@ function hbars(id,data,max,ticks,fmt,opts){
 })();
 
 hbars("gsBars",[["Dial and finishing",8,1],["Spring Drive",6,1],["Understated, not showy",6,0],["Japan and precision",5,0],["Value for the price",4,0]],15,[0,5,10,15],t=>t,{L:172,tip:r=>`<b>${r[0]}</b><br>${r[1]} of 15 respondents`});
+hbars("ensureBars",[["Tried it, then stopped",52,1],["Less than once a week",32,0],["Once a week",12,0],["Several times a week",4,0],["Daily",0,0]],60,[0,20,40,60],t=>t+"%",{L:172,tip:r=>`<b>${r[0]}</b><br>${r[1]}% of those who know Ensure`});
 hbars("igBars",[["Neighbouring club",69000,0],["YANG (club)",9663,1],["Mimi (restaurant)",3152,1],["The Riverhouse",2179,1],["YIN (bar)",1915,1]],70000,[0,20000,40000,60000],t=>t>=1000?(t/1000).toFixed(t%1000?1:0)+"K":t,{L:150,tip:r=>`<b>${r[0]}</b><br>${r[1].toLocaleString()} followers`});
 
 /* Euthymol payback */

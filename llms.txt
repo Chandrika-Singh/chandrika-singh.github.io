@@ -40,6 +40,7 @@ Languages: English, Hindi.
 - Consumer research: Reddit research (52 respondents), expert interviews, mystery shops, social listening and an AI answer audit (60 answers) for Grand Seiko in Singapore.
 - AI search visibility (AEO/GEO): audited 32 buyer prompts in three languages for a Southeast Asian mobile network (recommended in 3 of 24 unbranded prompts) and wrote a 90-day plan to reach 9; researched AI presence for a hospital group in India.
 - Campaigns and IMC: an 8-week, S$40,000 Singapore campaign for Hey! Chips, sized from TAM (0.95M) to SOM (5,000-8,000 buyers), with #HeyFitCheck and a Crunch Check sampling game.
+- Consumer research in a regulated category: for Abbott's Ensure in Indonesia (team project), 10 in-depth interviews and a 6,000-respondent simulated survey tested five hypotheses on why working parents in their 40s don't drink it regularly (84% know it, 16% drink it weekly); the plan repositions it from recovery to busy workdays with a 3-month Jakarta pilot.
 - Digital marketing: built the Euthymol deck, a S$138K Singapore plan (#TheLastDetail Valentine's campaign, craftspeople creators, Euthymol Life website and Polished Club CRM, hotel amenity pilot) forecast to add S$234K sales in Year 1 and pay back by month 18.
 - Competitive strategy: blue ocean strategy for The Riverhouse, a heritage venue in Clarke Quay (course project with a live brief).
 
@@ -48,6 +49,7 @@ Languages: English, Hindi.
 - [MegaCorp: the plan, the test and the comeback](https://chandrika-singh.github.io/#megacorp): strategy simulation, #1 of six firms.
 - [Getting brands named when customers ask AI](https://chandrika-singh.github.io/#ai): two confidential AEO/GEO engagements.
 - [Grand Seiko: Japan, in every detail](https://chandrika-singh.github.io/#grandseiko): luxury retail research and a 90-day boutique pilot.
+- [Ensure: making it an everyday habit](https://chandrika-singh.github.io/#ensure): adult nutrition consumer research, campaign and 4Ps plan.
 - [Euthymol: the last detail](https://chandrika-singh.github.io/#euthymol): digital marketing, creators, owned website and CRM.
 - [The Riverhouse: a secret worth finding](https://chandrika-singh.github.io/#riverhouse): hospitality audit and blue ocean plan.
 - [Hey! Chips: veggies that fit your day](https://chandrika-singh.github.io/#heychips): integrated campaign and media plan.
